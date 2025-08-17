@@ -14,7 +14,5 @@ public class VariableNamingConvention {
         System.out.println(first_name);
         System.out.println(MATH_PI);
         System.out.println(money$);
-
     }
-
 }

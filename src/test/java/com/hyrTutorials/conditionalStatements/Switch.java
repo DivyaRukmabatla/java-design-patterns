@@ -1,5 +1,4 @@
 package com.hyrTutorials.conditionalStatements;
-
 import java.util.Scanner;
 
 public class Switch {
